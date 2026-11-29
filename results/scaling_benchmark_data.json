@@ -1,0 +1,372 @@
+{
+  "benchmarks": [
+    {
+      "width": 512,
+      "height": 512,
+      "channels": 1,
+      "type": "Grayscale",
+      "size_mb": 0.25,
+      "sequential_time_s": 0.00016913,
+      "runs": [
+        {
+          "threads": 1,
+          "parallel_time_s": 0.00012415,
+          "speedup": 1.3623,
+          "efficiency": 136.2299
+        },
+        {
+          "threads": 2,
+          "parallel_time_s": 0.00008120,
+          "speedup": 2.0829,
+          "efficiency": 104.1467
+        },
+        {
+          "threads": 3,
+          "parallel_time_s": 0.00009850,
+          "speedup": 1.7171,
+          "efficiency": 57.2356
+        },
+        {
+          "threads": 4,
+          "parallel_time_s": 0.00008932,
+          "speedup": 1.8936,
+          "efficiency": 47.3409
+        },
+        {
+          "threads": 6,
+          "parallel_time_s": 0.00011935,
+          "speedup": 1.4171,
+          "efficiency": 23.6185
+        },
+        {
+          "threads": 8,
+          "parallel_time_s": 0.00013474,
+          "speedup": 1.2552,
+          "efficiency": 15.6904
+        }
+      ]
+    },
+    {
+      "width": 512,
+      "height": 512,
+      "channels": 3,
+      "type": "RGB",
+      "size_mb": 0.7500,
+      "sequential_time_s": 0.00030076,
+      "runs": [
+        {
+          "threads": 1,
+          "parallel_time_s": 0.00029121,
+          "speedup": 1.0328,
+          "efficiency": 103.2785
+        },
+        {
+          "threads": 2,
+          "parallel_time_s": 0.00028281,
+          "speedup": 1.0635,
+          "efficiency": 53.1725
+        },
+        {
+          "threads": 3,
+          "parallel_time_s": 0.00034465,
+          "speedup": 0.8726,
+          "efficiency": 29.0879
+        },
+        {
+          "threads": 4,
+          "parallel_time_s": 0.00028475,
+          "speedup": 1.0562,
+          "efficiency": 26.4055
+        },
+        {
+          "threads": 6,
+          "parallel_time_s": 0.00044126,
+          "speedup": 0.6816,
+          "efficiency": 11.3597
+        },
+        {
+          "threads": 8,
+          "parallel_time_s": 0.00027861,
+          "speedup": 1.0795,
+          "efficiency": 13.4937
+        }
+      ]
+    },
+    {
+      "width": 1024,
+      "height": 1024,
+      "channels": 1,
+      "type": "Grayscale",
+      "size_mb": 1.0000,
+      "sequential_time_s": 0.00102080,
+      "runs": [
+        {
+          "threads": 1,
+          "parallel_time_s": 0.00067559,
+          "speedup": 1.5110,
+          "efficiency": 151.0980
+        },
+        {
+          "threads": 2,
+          "parallel_time_s": 0.00032196,
+          "speedup": 3.1706,
+          "efficiency": 158.5312
+        },
+        {
+          "threads": 3,
+          "parallel_time_s": 0.00018987,
+          "speedup": 5.3763,
+          "efficiency": 179.2084
+        },
+        {
+          "threads": 4,
+          "parallel_time_s": 0.00015404,
+          "speedup": 6.6268,
+          "efficiency": 165.6690
+        },
+        {
+          "threads": 6,
+          "parallel_time_s": 0.00011505,
+          "speedup": 8.8726,
+          "efficiency": 147.8767
+        },
+        {
+          "threads": 8,
+          "parallel_time_s": 0.00025853,
+          "speedup": 3.9485,
+          "efficiency": 49.3568
+        }
+      ]
+    },
+    {
+      "width": 1024,
+      "height": 1024,
+      "channels": 3,
+      "type": "RGB",
+      "size_mb": 3.0000,
+      "sequential_time_s": 0.00109355,
+      "runs": [
+        {
+          "threads": 1,
+          "parallel_time_s": 0.00128774,
+          "speedup": 0.8492,
+          "efficiency": 84.9200
+        },
+        {
+          "threads": 2,
+          "parallel_time_s": 0.00113189,
+          "speedup": 0.9661,
+          "efficiency": 48.3065
+        },
+        {
+          "threads": 3,
+          "parallel_time_s": 0.00087586,
+          "speedup": 1.2485,
+          "efficiency": 41.6181
+        },
+        {
+          "threads": 4,
+          "parallel_time_s": 0.00056323,
+          "speedup": 1.9416,
+          "efficiency": 48.5388
+        },
+        {
+          "threads": 6,
+          "parallel_time_s": 0.00070547,
+          "speedup": 1.5501,
+          "efficiency": 25.8350
+        },
+        {
+          "threads": 8,
+          "parallel_time_s": 0.00083478,
+          "speedup": 1.3100,
+          "efficiency": 16.3747
+        }
+      ]
+    },
+    {
+      "width": 2048,
+      "height": 2048,
+      "channels": 1,
+      "type": "Grayscale",
+      "size_mb": 4.0000,
+      "sequential_time_s": 0.00179001,
+      "runs": [
+        {
+          "threads": 1,
+          "parallel_time_s": 0.00148279,
+          "speedup": 1.2072,
+          "efficiency": 120.7188
+        },
+        {
+          "threads": 2,
+          "parallel_time_s": 0.00206462,
+          "speedup": 0.8670,
+          "efficiency": 43.3496
+        },
+        {
+          "threads": 3,
+          "parallel_time_s": 0.00090224,
+          "speedup": 1.9839,
+          "efficiency": 66.1316
+        },
+        {
+          "threads": 4,
+          "parallel_time_s": 0.00089378,
+          "speedup": 2.0027,
+          "efficiency": 50.0682
+        },
+        {
+          "threads": 6,
+          "parallel_time_s": 0.00087304,
+          "speedup": 2.0503,
+          "efficiency": 34.1721
+        },
+        {
+          "threads": 8,
+          "parallel_time_s": 0.00115903,
+          "speedup": 1.5444,
+          "efficiency": 19.3051
+        }
+      ]
+    },
+    {
+      "width": 2048,
+      "height": 2048,
+      "channels": 3,
+      "type": "RGB",
+      "size_mb": 12.0000,
+      "sequential_time_s": 0.00450550,
+      "runs": [
+        {
+          "threads": 1,
+          "parallel_time_s": 0.00471061,
+          "speedup": 0.9565,
+          "efficiency": 95.6457
+        },
+        {
+          "threads": 2,
+          "parallel_time_s": 0.00412215,
+          "speedup": 1.0930,
+          "efficiency": 54.6498
+        },
+        {
+          "threads": 3,
+          "parallel_time_s": 0.00323268,
+          "speedup": 1.3937,
+          "efficiency": 46.4578
+        },
+        {
+          "threads": 4,
+          "parallel_time_s": 0.00297553,
+          "speedup": 1.5142,
+          "efficiency": 37.8545
+        },
+        {
+          "threads": 6,
+          "parallel_time_s": 0.00213020,
+          "speedup": 2.1151,
+          "efficiency": 35.2510
+        },
+        {
+          "threads": 8,
+          "parallel_time_s": 0.00237700,
+          "speedup": 1.8955,
+          "efficiency": 23.6932
+        }
+      ]
+    },
+    {
+      "width": 4096,
+      "height": 4096,
+      "channels": 1,
+      "type": "Grayscale",
+      "size_mb": 16.0000,
+      "sequential_time_s": 0.00604474,
+      "runs": [
+        {
+          "threads": 1,
+          "parallel_time_s": 0.00564181,
+          "speedup": 1.0714,
+          "efficiency": 107.1418
+        },
+        {
+          "threads": 2,
+          "parallel_time_s": 0.00413766,
+          "speedup": 1.4609,
+          "efficiency": 73.0455
+        },
+        {
+          "threads": 3,
+          "parallel_time_s": 0.00311531,
+          "speedup": 1.9403,
+          "efficiency": 64.6777
+        },
+        {
+          "threads": 4,
+          "parallel_time_s": 0.00246979,
+          "speedup": 2.4475,
+          "efficiency": 61.1867
+        },
+        {
+          "threads": 6,
+          "parallel_time_s": 0.00287219,
+          "speedup": 2.1046,
+          "efficiency": 35.0763
+        },
+        {
+          "threads": 8,
+          "parallel_time_s": 0.00290711,
+          "speedup": 2.0793,
+          "efficiency": 25.9912
+        }
+      ]
+    },
+    {
+      "width": 4096,
+      "height": 4096,
+      "channels": 3,
+      "type": "RGB",
+      "size_mb": 48.0000,
+      "sequential_time_s": 0.01636922,
+      "runs": [
+        {
+          "threads": 1,
+          "parallel_time_s": 0.01644938,
+          "speedup": 0.9951,
+          "efficiency": 99.5127
+        },
+        {
+          "threads": 2,
+          "parallel_time_s": 0.01418618,
+          "speedup": 1.1539,
+          "efficiency": 57.6942
+        },
+        {
+          "threads": 3,
+          "parallel_time_s": 0.01304948,
+          "speedup": 1.2544,
+          "efficiency": 41.8132
+        },
+        {
+          "threads": 4,
+          "parallel_time_s": 0.01426696,
+          "speedup": 1.1474,
+          "efficiency": 28.6838
+        },
+        {
+          "threads": 6,
+          "parallel_time_s": 0.01036998,
+          "speedup": 1.5785,
+          "efficiency": 26.3087
+        },
+        {
+          "threads": 8,
+          "parallel_time_s": 0.00960784,
+          "speedup": 1.7037,
+          "efficiency": 21.2967
+        }
+      ]
+    }
+  ]
+}
